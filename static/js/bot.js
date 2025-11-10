@@ -28,8 +28,8 @@ const msgerForm = get(".msger-inputarea");
 const msgerInput = get(".msger-input");
 const msgerChat = get(".msger-chat");
 // Icons made by Freepik from www.flaticon.com
-const BOT_IMG = "static/img/mhcicon.png";
-const PERSON_IMG = "static/img/person.png";
+const BOT_IMG = "static/img/psychiatrist-image.png";
+const PERSON_IMG = "static/img/smilling-man.jpg";
 const BOT_NAME = "    Psychiatrist Bot";
 const PERSON_NAME = "You";
 msgerForm.addEventListener("submit", event => {

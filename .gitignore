@@ -16,3 +16,95 @@ model/swa_eng_model/target
 model/swa_eng_model/tokeniconfig.json
 model/swa_eng_model/vocab.
 
+# -----------------------------
+# PYTHON BASICS
+# -----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment folders
+venv/
+.venv/
+env/
+.env/
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# -----------------------------
+# ENVIRONMENTS / SETTINGS
+# -----------------------------
+*.env
+.env/
+*.ini
+*.cfg
+*.toml
+
+# IDE / EDITOR FILES
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+
+# -----------------------------
+# MODEL & ML FILES
+# -----------------------------
+# Ignore large ML model files (weights, checkpoints, etc.)
+*.bin
+*.h5
+*.ckpt
+*.pth
+*.pt
+*.onnx
+
+# Hugging Face / Transformers models
+model/
+*.json
+*.spm
+*.vocab
+*.tokenizer
+*.safetensors
+
+# Optional: if you want to keep config but ignore weights
+# !model/**/config.json
+# !model/**/tokenizer_config.json
+
+# -----------------------------
+# LOGS & TEMP FILES
+# -----------------------------
+*.log
+logs/
+tmp/
+temp/
+.DS_Store
+
+# -----------------------------
+# NOTEBOOKS
+# -----------------------------
+.ipynb_checkpoints/
+
+# -----------------------------
+# STATIC / FRONTEND (optional)
+# -----------------------------
+node_modules/
+
+

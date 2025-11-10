@@ -9,10 +9,6 @@ from keras.models import load_model
 model = load_model('model.h5')
 import json
 import random
-
-
-
-
 from transformers import pipeline, AutoTokenizer, AutoModelForSeq2SeqLM
 import spacy
 from spacy.language import Language
